@@ -1,0 +1,62 @@
+// Everything shown on the site is listed here.
+// Mark a piece sold by changing  sold: false  to  sold: true  and saving.
+// "file" is the picture's name in the images folder (name.jpg is large, name-sm.jpg is small).
+
+const WORKS = [
+  { title: "Monarch", details: "Oil on canvas, 24 × 30 in, 2026", sold: false,
+    file: "monarch", alt: "A crowned man covering one eye, a cigarette in his hand, surrounded by monarch butterflies", w: 1465, h: 1800 },
+  { title: "Apollo Belvedere", details: "Acrylic on canvas, 22 × 28 in, 2026", sold: false,
+    file: "apollo-belvedere", alt: "A classical bust overgrown with vines", w: 1414, h: 1799 },
+  { title: "Greatness Inspires Greatness", details: "Oil on canvas, 36 × 36 in, 2026", sold: false,
+    file: "greatness-inspires-greatness", alt: "A basketball player in red leaping in celebration before a packed crowd", w: 1799, h: 1799 },
+  { title: "Watchful Eyes", details: "Oil on canvas, 36 × 24 in, 2026", sold: false,
+    file: "watchful-eyes", alt: "A bear in a dark pine forest", w: 1800, h: 1200 },
+  { title: "Skin Study", details: "Oil on canvas, 14 × 11 in, 2026", sold: true,
+    file: "skin-study", alt: "Close-up of a green eye and the skin around it", w: 1800, h: 1395 },
+  { title: "Bloom", details: "Acrylic on canvas, 22 × 28 in, 2025", sold: true,
+    file: "bloom", alt: "A woman whose eyes are covered by flowers", w: 1525, h: 1799 },
+  { title: "Icarus", details: "Acrylic on canvas, 24 × 36 in, 2025", sold: false,
+    file: "icarus", alt: "A winged figure falling from a blazing sky", w: 1255, h: 1800 },
+  { title: "Study of Destruction by Thomas Cole", details: "Miniature study, acrylic on canvas, 24 × 18 in, 2025", sold: false,
+    file: "study-of-destruction", alt: "A classical city falling in fire and storm", w: 1800, h: 1350 },
+  { title: "The Price of Success", details: "Oil on canvas, 30 × 24 in, 2026", sold: false,
+    file: "the-price-of-success", alt: "A man in a suit slumped over coffee and newspapers", w: 1800, h: 1440 },
+  { title: "Study of The Fallen Angel by Alexandre Cabanel", details: "Miniature study, acrylic on canvas, 16 × 12 in, 2025", sold: false,
+    file: "study-of-the-fallen-angel", alt: "A winged nude figure hiding his face behind his arms", w: 1800, h: 1350 },
+  { title: "Time", details: "Charcoal on paper, 18 × 24 in, 2025", sold: false,
+    file: "time", alt: "A hand reaching for a hanging pocket watch", w: 1350, h: 1800 },
+  { title: "Daniel Craig", details: "Charcoal on paper, 18 × 24 in, 2023", sold: false,
+    file: "daniel-craig", alt: "Portrait of Daniel Craig smoking", w: 1350, h: 1800 },
+  { title: "Prometheus", details: "Charcoal on paper, 16 × 20 in, 2023", sold: false,
+    file: "prometheus", alt: "A chained figure surrounded by ravens", w: 1203, h: 1800 },
+];
+
+const MORE = {
+  "Paintings": [
+    { sold: false, file: "p-lily", alt: "Woman with a lily in her hair", w: 1035, h: 1400 },
+    { sold: false, file: "p-hand", alt: "Woman leaning on a table", w: 1049, h: 1400 },
+    { sold: false, file: "p-tiger", alt: "Roaring tiger", w: 1149, h: 1400 },
+    { sold: false, file: "p-planets", alt: "Woman against a night sky with planets", w: 1110, h: 1400 },
+    { sold: false, file: "p-koi", alt: "Two koi among lily pads", w: 1133, h: 1400 },
+    { sold: false, file: "p-tiger-eye", alt: "Close-up of a tiger’s eye", w: 1000, h: 1400 },
+    { sold: false, file: "p-color-hair", alt: "Profile with hair of swirling color", w: 1400, h: 1041 },
+  ],
+  "Charcoal and graphite": [
+    { sold: false, file: "c-fedora", alt: "Man in a fedora", w: 1256, h: 1400 },
+    { sold: false, file: "c-smoke", alt: "Man smoking a cigarette", w: 1072, h: 1400 },
+    { sold: false, file: "c-flower", alt: "Woman with a flower in her hair", w: 1148, h: 1400 },
+    { sold: false, file: "c-letters", alt: "Eyes above two handwritten pages", w: 1400, h: 930 },
+    { sold: false, file: "c-serpent", alt: "Man wrapped by a serpent", w: 930, h: 1400 },
+    { sold: false, file: "c-braids", alt: "Girl with braids", w: 972, h: 1400 },
+    { sold: false, file: "c-boxer", alt: "Boxer celebrating", w: 1400, h: 1050 },
+    { sold: false, file: "c-falling", alt: "Falling figure", w: 1050, h: 1400 },
+    { sold: false, file: "c-braided", alt: "Woman holding her braid", w: 1061, h: 1400 },
+    { sold: false, file: "c-ink-serpent", alt: "Face and serpent", w: 1220, h: 1400 },
+    { sold: false, file: "c-long-hair", alt: "Man with long hair", w: 1079, h: 1400 },
+    { sold: false, file: "c-beanie", alt: "Woman in a knit hat", w: 998, h: 1400 },
+    { sold: false, file: "c-hands", alt: "Hands around an eye in a triangle", w: 1050, h: 1400 },
+    { sold: false, file: "c-curls", alt: "Portrait with curled hair", w: 1033, h: 1400 },
+    { sold: false, file: "c-hound", alt: "Hound in profile", w: 958, h: 1400 },
+    { sold: false, file: "c-cat-dog", alt: "Cat and dog by a window", w: 1013, h: 1400 },
+  ],
+};

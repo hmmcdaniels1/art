@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hayden McDaniels, painter</title>
+<meta name="claude:search" content="Art portfolio website for painter and illustrator Hayden McDaniels of New Orleans. Browse oil, acrylic and charcoal works with sizes and sold markers, open any piece larger, and find contact details. Dark blue opening screen with a large painting, then a clean gallery wall.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Oil, acrylic and charcoal work by Hayden McDaniels, a realist painter and illustrator in New Orleans, Louisiana.">
+<meta property="og:title" content="Hayden McDaniels, painter and illustrator">
+<meta property="og:description" content="High-contrast realist paintings and charcoal drawings. New Orleans, Louisiana.">
+<meta property="og:image" content="https://hmmcdaniels1.github.io/art/images/the-price-of-success.jpg">
+<style>
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url(fonts/source-sans-3.woff2) format("woff2");font-weight:200 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141211);--ink:light-dark(#1b1715,#f4efec);--soft:light-dark(#5d5550,#b8aea8);--line:light-dark(#ddd7d3,#3a3431);--link:light-dark(#2456ad,#8db4f5);--night:#0a1328;--blue:#2f66c4;--sold:light-dark(#c4161c,#ff6b66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.name{font-family:Archivo,system-ui,sans-serif;font-stretch:88%;font-weight:750;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,46px)}h3{font-size:23px}
+p{margin:0;max-width:62ch}a{color:var(--link)}img{display:block;max-width:100%;height:auto}
+.in{width:min(1240px,100% - 40px);margin-inline:auto}
+section{padding-block:clamp(56px,8vw,96px)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:2px solid currentColor;border-radius:6px;font-weight:600;text-decoration:none;color:inherit}
+.btn.main{background:var(--blue);border-color:var(--blue);color:#fff}.btn:hover{filter:brightness(1.14)}
+.sold{color:var(--sold);font-weight:700;white-space:nowrap}.sold::before{content:"";display:inline-block;width:.62em;height:.62em;border-radius:50%;background:currentColor;margin-right:.4em}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body id="top">
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--night);color:#fff;border-bottom:1px solid #33476f}
+nav .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:20px;min-height:60px}
+nav a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}nav .links{display:flex;gap:22px}nav .links a:hover{text-decoration:underline;text-underline-offset:6px}nav .name{font-size:20px}
+@media(max-width:480px){nav .in{padding-block:4px}nav .links{gap:18px}}
+</style>
+<nav><div class="in"><a class="name" href="#top">Hayden McDaniels</a><div class="links"><a href="#work">Work</a><a href="#more">More</a><a href="#about">About</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+header{background:linear-gradient(125deg,#0a1328 0%,#14264d 48%,#2c4a80 100%);color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:center;padding-block:clamp(28px,4vw,52px)}
+.hero h1{font-size:clamp(46px,6.6vw,86px);line-height:.98}
+.hero p{font-size:clamp(19px,1.7vw,22px);color:#d3dcec;max-width:36ch;margin-block:22px 30px}
+.act{display:flex;flex-wrap:wrap;gap:12px}
+.hero button{padding:0;border:0;background:none}.hero img{width:100%;border:3px solid #fff}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-top:1px solid #33476f;padding-block:24px 32px;margin-block:0}
+.facts dt{color:#b3c2dd;font-size:16px}.facts dd{margin:0;font-weight:600;font-size:19px}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}.hero button{justify-self:center}.facts{grid-template-columns:minmax(0,1fr);gap:14px}}
+</style>
+<header>
+<div class="in hero">
+<div><h1>Hayden McDaniels</h1>
+<p>Realist painter and illustrator in New Orleans. I build high-contrast portraits in oil, acrylic and charcoal.</p>
+<div class="act"><a class="btn main" href="#work">See the work</a><a class="btn" href="#contact">Contact me</a></div></div>
+<button type="button" data-open="the-price-of-success" aria-label="View The Price of Success larger"><img src="images/the-price-of-success.jpg" width="1800" height="1440" alt="The Price of Success, a painting of a man in a suit slumped over coffee and newspapers" fetchpriority="high"></button>
+</div>
+<dl class="in facts"><div><dt>Mediums</dt><dd>Oil, acrylic, charcoal</dd></div><div><dt>Based in</dt><dd>New Orleans, Louisiana</dd></div><div><dt>Exhibited at</dt><dd>McCall Gallery, 607 Julia Street</dd></div></dl>
+</header>
+
+<style>
+.lead{color:var(--soft);margin-top:14px}
+.wall{columns:3;column-gap:32px;margin-top:40px}
+figure{margin:0 0 38px;break-inside:avoid}
+figure button{display:block;width:100%;padding:0;border:0;background:none}figure img{width:100%;transition:opacity .2s}figure button:hover img{opacity:.88}
+figcaption{padding-top:12px;color:var(--soft);line-height:1.4}figcaption h3{color:var(--ink);font-size:20px;margin-bottom:3px}
+@media(max-width:900px){.wall{columns:2;column-gap:20px}}@media(max-width:520px){.wall{columns:1}}
+</style>
+<section id="work"><div class="in"><h2>Selected work</h2>
+<p class="lead">Recent paintings, studies after the old masters, and charcoal. Select a piece to see it larger. A red dot means it has sold.</p>
+<div class="wall" id="wall"></div></div></section>
+
+<style>
+#more{border-top:1px solid var(--line)}
+.row{margin-top:44px}.row header{all:unset;display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.row header div{display:flex;gap:8px}.arrow{width:46px;height:46px;border:1px solid var(--line);border-radius:6px;background:none;font-size:24px;line-height:1}.arrow:hover{border-color:var(--ink)}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:14px}
+.strip button{flex:none;padding:0;border:0;background:none;scroll-snap-align:start}.strip img{height:clamp(230px,30vw,340px);width:auto;max-width:none}
+</style>
+<section id="more"><div class="in"><h2>More work and sketchbook pieces</h2><div id="rows"></div></div></section>
+
+<style>
+#about{background:var(--night);color:#fff}
+.about{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:center}
+.about p{margin-top:18px;color:#d3dcec;font-size:20px}.about img{width:100%}
+@media(max-width:700px){.about{grid-template-columns:minmax(0,1fr)}.about img{max-width:340px}}
+</style>
+<section id="about"><div class="in about">
+<img src="images/studio.jpg" width="359" height="479" loading="lazy" alt="Hayden McDaniels at the easel, painting Greatness Inspires Greatness">
+<div><h2>About me</h2>
+<p>My name is Hayden McDaniels and I am a 20 year old painter and illustrator based in New Orleans, Louisiana.</p>
+<p>I've spent the past 4 years developing a realism style focused on high-contrast portraits that use stark blacks and whites to tell a story. Using the lessons learned from studying the masters, my focus has shifted to applying their techniques to portray modern compositions.</p>
+<p>For me art is an ever-evolving journey. With each piece I seek to push myself to do something I've never quite done before, embrace the challenges, and continue building my skillset.</p></div>
+</div></section>
+
+<style>
+#contact p{margin-block:14px 26px;font-size:20px}#contact .mail{display:block;margin-top:22px;font-size:20px;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding-block:24px;color:var(--soft);font-size:16px}
+</style>
+<section id="contact"><div class="in"><h2>Contact me</h2>
+<p>I'm looking for gallery representation in New Orleans. Email me for prices, availability or more images of any piece.</p>
+<a class="btn main" href="mailto:Hmmcdaniels1@gmail.com?subject=Your%20artwork">Email me</a>
+<a class="mail" href="mailto:Hmmcdaniels1@gmail.com">Hmmcdaniels1@gmail.com</a></div></section>
+<footer><div class="in">© 2026 Hayden McDaniels. All artwork by the artist.</div></footer>
+
+<style>
+dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0b0807;color:#fff}
+dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+#big{width:100%;height:100%;object-fit:contain;padding:16px 16px 0}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:14px 20px 18px}
+.bar h3{font-size:21px}.bar p{color:#c9bdb5}.bar .sold{color:#ff6b66;margin-left:10px}.bar div:last-child{display:flex;gap:8px}
+.bar button{min-width:48px;height:48px;border:1px solid #6b5f58;border-radius:6px;background:none;font-size:18px;padding:0 14px}
+</style>
+<dialog id="box" aria-label="Artwork, enlarged"><img id="big" alt=""><div class="bar"><div aria-live="polite"><h3 id="bt"></h3><p id="bd"></p></div><div><button type="button" id="prev" aria-label="Previous piece">‹</button><button type="button" id="next" aria-label="Next piece">›</button><button type="button" id="shut">Close</button></div></div></dialog>
+
+<script src="works.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const tag=w=>w.sold?' <span class="sold">Sold</span>':'';
+const img=(w,lazy)=>`<img src="images/${w.file}-sm.jpg" width="${w.w}" height="${w.h}" alt="${w.alt}"${lazy?' loading="lazy"':''}>`;
+$('wall').innerHTML=WORKS.map((w,i)=>`<figure><button type="button" data-open="${w.file}" aria-label="View ${w.title} larger">${img(w,i>3)}</button><figcaption><h3>${w.title}</h3>${w.details}${w.sold?'<br>'+tag(w):''}</figcaption></figure>`).join('');
+$('rows').innerHTML=Object.entries(MORE).map(([name,list])=>`<div class="row"><header><h3>${name}</h3><div><button type="button" class="arrow" data-by="-1" aria-label="Scroll ${name} back">‹</button><button type="button" class="arrow" data-by="1" aria-label="Scroll ${name} forward">›</button></div></header><div class="strip" tabindex="0" role="group" aria-label="${name}, scrolls sideways">${list.map(w=>`<button type="button" data-open="${w.file}" aria-label="View larger: ${w.alt}">${img(w,1)}</button>`).join('')}</div></div>`).join('');
+const all=[...WORKS,...Object.values(MORE).flat()];let at=0;
+const show=i=>{at=(i+all.length)%all.length;const w=all[at];$('big').src=`images/${w.file}.jpg`;$('big').alt=w.alt;$('bt').textContent=w.title||w.alt;$('bd').innerHTML=(w.details||'')+tag(w)};
+document.addEventListener('click',e=>{
+  const o=e.target.closest('[data-open]'),s=e.target.closest('[data-by]');
+  if(o){show(all.findIndex(w=>w.file===o.dataset.open));$('box').showModal()}
+  if(s){const r=s.closest('.row').querySelector('.strip');r.scrollBy({left:s.dataset.by*r.clientWidth*.8,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+});
+$('prev').onclick=()=>show(at-1);$('next').onclick=()=>show(at+1);$('shut').onclick=()=>$('box').close();
+$('box').addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1)});
+}
+</script>
+</body>
+</html>
